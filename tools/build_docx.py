@@ -58,7 +58,6 @@ def load_content_specs():
             specs[sid] = spec
     order = site_section_ids()
     ids = [sid for sid in order if sid in specs]
-    ids += [sid for sid in specs if sid not in order]
     return [(sid, specs[sid]) for sid in ids]
 
 FONT = "Times New Roman"

@@ -1,0 +1,122 @@
+{
+  "id": "math-limits",
+  "title": "Практика: пределы",
+  "nav": "Пределы",
+  "type": "exercises",
+  "description": "Решения № 1–49 по пособию, с. 38–39. В № 3 в условии разные переменные; показаны буквальное и предполагаемое прочтения. Преобразования в части задач сокращены.",
+  "card": {
+    "description": "Пределы с преобразованиями и пояснениями.",
+    "meta": "№ 1–49"
+  },
+  "groups": [
+    {
+      "heading": "Пределы на бесконечности",
+      "note": "Старшие степени и сопряжённые выражения.",
+      "exercises": [
+        {
+          "number": 1,
+          "instruction": "Пределы № 1–19",
+          "items": [
+            "**№ 1.** $\\displaystyle\\lim_{n\\to\\infty}\\frac{2n+1}{n+1}=\\frac21=2$.",
+            "**№ 2.** $\\displaystyle\\lim_{n\\to\\infty}\\frac{3n+1}{2n-1}=\\frac32$.",
+            "**№ 3.** $\\displaystyle\\lim_{n\\to\\infty}\\frac{x^2-3x}{x^2-8}$. В оригинале под знаком предела указано $n\\to\\infty$, хотя выражение зависит от $x$: при буквальном чтении предел равен самому выражению при $x^2\\ne8$. Если предполагается $x\\to\\infty$, ответ равен $1$.",
+            "**№ 4.** $\\displaystyle\\lim_{x\\to\\infty}\\frac{4x^2}{x^2-1}=4$.",
+            "**№ 5.** $\\displaystyle\\lim_{x\\to\\infty}\\frac{1+2x+x^3}{10x^3+x^2-80}=\\frac1{10}$.",
+            "**№ 6.** $\\displaystyle\\lim_{x\\to\\infty}\\frac{10x^2-x-6}{3x-x^3}=0$.",
+            "**№ 7.** $\\displaystyle\\lim_{x\\to\\infty}\\frac{x^3+1}{5x^4+8x^2+2}=0$.",
+            "**№ 8.** $\\displaystyle\\lim_{x\\to\\infty}\\frac{x^3-2x+6}{-3x^3+x^2-21}=-\\frac13$.",
+            "**№ 9.** $\\displaystyle\\lim_{x\\to\\infty}\\frac{20x^2-5x+4}{20x-1}=+\\infty$, так как дробь эквивалентна $x$.",
+            "**№ 10.** $\\displaystyle\\lim_{x\\to\\infty}\\frac{3x^5+2x+1}{x^3-1}=+\\infty$, так как дробь эквивалентна $3x^2$.",
+            "**№ 11.** $\\displaystyle\\lim_{n\\to\\infty}\\frac{(2-n)(3-n)(4-n)}{(3n+1)^3}=-\\frac1{27}$.",
+            "**№ 12.** $\\displaystyle\\lim_{n\\to\\infty}\\frac{(1+n)(2+n)(3+n)}{3n^3-1}=\\frac13$.",
+            "**№ 13.** $\\displaystyle\\lim_{n\\to\\infty}\\frac{n^2-n-1}{\\sqrt{n^3+2+5n^2}}=+\\infty$: дробь эквивалентна $\\sqrt n$.",
+            "**№ 14.** $\\displaystyle\\lim_{b\\to\\infty}\\frac{b+\\sqrt{1+b^2+b^4}}{\\sqrt{9b^4+1}}=\\frac13$; делим числитель и знаменатель на $b^2$.",
+            "**№ 15.** $\\displaystyle\\lim_{n\\to\\infty}\\frac{\\sqrt{2n^2+1}}{2n-1}=\\frac{\\sqrt2}{2}$.",
+            "**№ 16.** $\\displaystyle\\lim_{n\\to\\infty}\\frac{3n+1}{\\sqrt{3n^3+1}}=0$.",
+            "**№ 17.** $\\displaystyle\\lim_{n\\to\\infty}\\frac{\\sqrt[3]n-9n^2}{3n-\\sqrt[4]{81n^8+1}}=3$: после деления на $n^2$ получаем $(-9)/(-3)$.",
+            "**№ 18.** $\\displaystyle\\lim_{n\\to\\infty}(\\sqrt{n^2+n+1}-\\sqrt{n^2-n})=\\lim\\frac{2n+1}{\\sqrt{n^2+n+1}+\\sqrt{n^2-n}}=1$.",
+            "**№ 19.** $\\displaystyle\\lim_{n\\to\\infty}(n-\\sqrt{n^2-n+1})=\\lim\\frac{n-1}{n+\\sqrt{n^2-n+1}}=\\frac12$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Неопределённость 0/0",
+      "note": "Разложение на множители и сокращение.",
+      "exercises": [
+        {
+          "number": 2,
+          "instruction": "Пределы № 20–24",
+          "items": [
+            "**№ 20.** $\\displaystyle\\lim_{x\\to-1}\\frac{x^3+1}{x^2-4x-5}=\\lim\\frac{x^2-x+1}{x-5}=-\\frac12$.",
+            "**№ 21.** $\\displaystyle\\lim_{x\\to1}\\frac{2x^4-x^2-1}{x^3+2x^2-x-2}=\\lim\\frac{(x+1)(2x^2+1)}{(x+1)(x+2)}=1$.",
+            "**№ 22.** $\\displaystyle\\lim_{x\\to5}\\frac{x^2-6x+5}{x^2-25}=\\lim\\frac{x-1}{x+5}=\\frac25$.",
+            "**№ 23.** $\\displaystyle\\lim_{x\\to2}\\frac{3x^2-6x}{x^2-4}=\\lim\\frac{3x}{x+2}=\\frac32$.",
+            "**№ 24.** $\\displaystyle\\lim_{x\\to2}\\frac{x^2-9x+14}{x^3-8}=\\lim\\frac{x-7}{x^2+2x+4}=-\\frac5{12}$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Эквивалентные бесконечно малые",
+      "note": "Углы в радианах; эквивалентности используются при вычислении предела.",
+      "exercises": [
+        {
+          "number": 3,
+          "instruction": "Пределы № 25–36",
+          "items": [
+            "**№ 25.** $\\displaystyle\\lim_{x\\to0}\\frac{2\\arcsin x}{3\\operatorname{tg}2x}\\sim\\frac{2x}{6x}=\\frac13$.",
+            "**№ 26.** $\\displaystyle\\lim_{x\\to0}\\frac{3\\sin x}{\\operatorname{arctg}2x}=\\frac32$.",
+            "**№ 27.** $\\displaystyle\\lim_{x\\to0}\\frac{\\ln(1+5x)}{\\sin(0{,}5x)}=\\frac5{0{,}5}=10$.",
+            "**№ 28.** $\\displaystyle\\lim_{x\\to1}\\frac{e^{x-1}-1}{\\operatorname{arctg}(x^2-1)}=\\lim\\frac{x-1}{(x-1)(x+1)}=\\frac12$.",
+            "**№ 29.** $\\displaystyle\\lim_{x\\to0}\\frac{1-\\cos2x}{x\\sin x}\\sim\\frac{2x^2}{x^2}=2$.",
+            "**№ 30.** $\\displaystyle\\lim_{x\\to0}\\frac{\\operatorname{tg}(x/5)}{\\ln(1+2x)}=\\frac1{10}$.",
+            "**№ 31.** $\\displaystyle\\lim_{x\\to2}\\frac{\\arcsin(x^2-4)}{e^{x-2}-1}=\\lim\\frac{(x-2)(x+2)}{x-2}=4$.",
+            "**№ 32.** $\\displaystyle\\lim_{x\\to0}\\frac{x\\operatorname{tg}x}{1-\\cos3x}\\sim\\frac{x^2}{9x^2/2}=\\frac29$.",
+            "**№ 33.** $\\displaystyle\\lim_{x\\to0}\\frac{\\ln(1+\\sin x)}{e^{\\operatorname{tg}4x}-1}=\\frac{x}{4x}=\\frac14$.",
+            "**№ 34.** $\\displaystyle\\lim_{x\\to0}\\frac{e^{\\sin5x}-1}{\\ln(1+\\operatorname{tg}x)}=\\frac{5x}{x}=5$.",
+            "**№ 35.** $\\displaystyle\\lim_{x\\to0}\\frac{\\ln(1+x)}x=1$.",
+            "**№ 36.** $\\displaystyle\\lim_{x\\to1}\\frac{x^2-1}{\\ln x}=\\lim\\frac{(x-1)(x+1)}{x-1}=2$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Логарифмы и степени",
+      "note": "Непрерывность и знак показателя.",
+      "exercises": [
+        {
+          "number": 4,
+          "instruction": "Пределы № 37–39",
+          "items": [
+            "**№ 37.** $\\displaystyle\\lim_{x\\to\\infty}(\\ln(2x+1)-\\ln(x+2))=\\ln\\lim\\frac{2x+1}{x+2}=\\ln2$.",
+            "**№ 38.** $\\displaystyle\\lim_{x\\to\\infty}\\left(\\frac12+\\frac1x\\right)^{1/x}=1$: основание стремится к $1/2$, показатель к нулю.",
+            "**№ 39.** $\\displaystyle\\lim_{x\\to-\\infty}\\left(2+\\frac1x\\right)^x=0$: основание стремится к $2>1$, показатель к $-\\infty$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Степенные пределы",
+      "note": "Для положительного основания используем логарифмирование.",
+      "exercises": [
+        {
+          "number": 5,
+          "instruction": "Пределы № 40–49",
+          "items": [
+            "**№ 40.** $\\displaystyle\\lim_{x\\to\\infty}\\left(\\cos\\frac2x\\right)^{x^2}=e^{-2}$, поскольку $x^2\\ln(\\cos(2/x))\\to-2$.",
+            "**№ 41.** $\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\frac1x\\right)^{1/x}=1$, так как логарифм стремится к нулю.",
+            "**№ 42.** $\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\frac{3x}{x^2+1}\\right)^{x-4}=e^3$, поскольку $(x-4)3x/(x^2+1)\\to3$.",
+            "**№ 43.** $\\displaystyle\\lim_{x\\to1}(2-x^2)^{1/(x-1)}=e^{-2}$, поскольку $(1-x^2)/(x-1)\\to-2$.",
+            "**№ 44.** $\\displaystyle\\lim_{x\\to2}(5-x^2)^{1/(x-2)}=e^{-4}$, поскольку $(4-x^2)/(x-2)\\to-4$.",
+            "**№ 45.** $\\displaystyle\\lim_{x\\to\\infty}\\left(1-\\frac{7x+4}{2x^2+3x-1}\\right)^{3x+5}=e^{-21/2}$.",
+            "**№ 46.** $\\displaystyle\\lim_{x\\to2}(3-x)^{1/(x-2)}=e^{-1}$.",
+            "**№ 47.** $\\displaystyle\\lim_{x\\to3}(4-x)^{1/(3-x)}=e$, поскольку $(3-x)/(3-x)=1$.",
+            "**№ 48.** $\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\frac{5x}{x^2-2}\\right)^{x+7}=e^5$.",
+            "**№ 49.** $\\displaystyle\\lim_{x\\to\\infty}\\left(1-\\frac{5x-3}{3x^2+2x-7}\\right)^{2x-41}=e^{-10/3}$."
+          ]
+        }
+      ]
+    }
+  ]
+}

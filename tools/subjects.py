@@ -103,6 +103,10 @@ def render_hub_cards(subjects, indent="          "):
     lines = []
     for number, subject in enumerate(subjects, 1):
         meta, soon = page_meta(subject["page"])
+        if subject.get("materials_page") and not sections_on_page(subject["page"]):
+            count = len(sections_on_page(subject["materials_page"]))
+            if count:
+                meta, soon = f"{count} {plural(count, 'работа', 'работы', 'работ')} в лабораторных", False
         meta_class = "meta is-soon" if soon else "meta"
         theme = html.escape(subject["id"], quote=True)
         page = html.escape(subject["page"], quote=True)

@@ -18,7 +18,11 @@
         <span class="brand-mark">ДЗ</span>
         <span class="brand-text">Домашние<span>работы</span></span>
       </a>
-      <nav class="nav" aria-label="Разделы страницы"></nav>
+      <nav class="nav" aria-label="Разделы страницы">
+        <a href="#math-theory">Конспект</a>
+        <a href="#math-algebra">Алгебра</a>
+        <a href="#math-limits">Пределы</a>
+      </nav>
     </div>
     <div class="container header-subnav">
       <!-- subject-nav:start -->
@@ -38,18 +42,729 @@
       <div class="container">
         <p class="eyebrow">Математика · Домашняя работа</p>
         <h1>Математика — <em>решения задач</em></h1>
-        <p class="lead">Алгебра, геометрия, уравнения и задачи с полными решениями. Формулы оформлены как в учебнике — с помощью KaTeX.</p>
-        <div class="hero-cards"></div>
+        <p class="lead">Первый семестр: краткая теория и решения по линейной алгебре, векторам и пределам. Материал не заменяет полную запись пособия и всех его примеров. Для отображения формул KaTeX нужен интернет.</p>
+        <div class="hero-cards">
+          <a class="hero-card" href="#math-theory">
+            <span class="num">01</span>
+            <h3>Конспект: матрицы, векторы и пределы</h3>
+            <p>Определения, формулы и разобранные примеры.</p>
+            <span class="meta">9 тем · кратко</span>
+          </a>
+          <a class="hero-card" href="#math-algebra">
+            <span class="num">02</span>
+            <h3>Линейная и векторная алгебра</h3>
+            <p>Матрицы, определители, системы и векторы.</p>
+            <span class="meta">№ 1–20 · краткие решения</span>
+          </a>
+          <a class="hero-card" href="#math-limits">
+            <span class="num">03</span>
+            <h3>Практика: пределы</h3>
+            <p>Пределы с преобразованиями и пояснениями.</p>
+            <span class="meta">№ 1–49</span>
+          </a>
+        </div>
       </div>
     </section>
 
-    <!-- empty-section:start -->
-    <section class="section empty-section">
+    <section id="math-theory" class="section">
       <div class="container">
-        <p class="empty-state big">Заданий по математике пока нет. Раздел появится, как только будут материалы.</p>
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Задача 01</p>
+            <h2>Конспект: матрицы, векторы и пределы</h2>
+          </div>
+          <p class="section-desc">Сокращённый конспект 1.1–1.4 и 2.1–2.5; примеры ниже дополняют, но не заменяют все примеры пособия. Источник: Н. В. Емельянова, «Математика. Часть 1», с. 3–21 и 25–37.</p>
+        </div>
+        <div class="subhead">
+          <div>
+            <h3>1.1. Матрицы</h3>
+            <p>Краткая теория и дополнительный пример.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 1</h3>
+              <p>Определения и приёмы</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Матрица $A=(a_{ij})$ размера $m\times n$ — таблица из $m$ строк и $n$ столбцов. Элемент $a_{ij}$ стоит в строке $i$, столбце $j$. Равные матрицы имеют одинаковый размер и равные соответствующие элементы.</li>
+            <li><strong>Квадратная</strong> матрица имеет одинаковое число строк и столбцов; <strong>диагональная</strong> — квадратная матрица с нулями вне главной диагонали. - <strong>Единичная</strong> $E$ — диагональная матрица с единицами на диагонали; <strong>нулевая</strong> состоит из нулей. - Матрица-строка имеет одну строку, матрица-столбец — один столбец. Симметрическая матрица удовлетворяет $A^T=A$. - При транспонировании строки и столбцы меняются местами: $(A^T)_{ij}=a_{ji}$.</li>
+            <li>Матрицы одинакового размера складывают и вычитают поэлементно; при умножении на число каждый элемент умножают на это число. Если $A$ имеет размер $m\times n$, а $B$ — $n\times p$, то произведение $C=AB$ имеет размер $m\times p$ и $c_{ij}=\sum_{k=1}^{n}a_{ik}b_{kj}.$</li>
+            <li>Порядок множителей важен: вообще говоря, $AB\ne BA$; обратное произведение может быть вообще не определено.</li>
+            <li>Пример. Если \(A=\begin{pmatrix}1&amp;2\\0&amp;1\end{pmatrix}\), \(B=\begin{pmatrix}2&amp;0\\3&amp;1\end{pmatrix}\), то \(AB=\begin{pmatrix}8&amp;2\\3&amp;1\end{pmatrix}\), а \(BA=\begin{pmatrix}2&amp;4\\3&amp;7\end{pmatrix}\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>1.2. Определители</h3>
+            <p>Краткая теория и дополнительный пример.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 2</h3>
+              <p>Определения и приёмы</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Определитель $\det A$ — число, соответствующее квадратной матрице. Для второго и третьего порядков: $\begin{vmatrix}a&amp;b\\c&amp;d\end{vmatrix}=ad-bc,$ $\begin{vmatrix}a&amp;b&amp;c\\d&amp;e&amp;f\\g&amp;h&amp;i\end{vmatrix}=aei+bfg+cdh-ceg-bdi-afh.$</li>
+            <li>Свойства: транспонирование не меняет определитель; перестановка двух строк или столбцов меняет его знак; при нулевом ряде, двух одинаковых или пропорциональных параллельных рядах определитель равен нулю. Общий множитель ряда можно вынести за знак определителя. Прибавление к строке другой строки, умноженной на число, определитель не меняет; аналогично для столбцов.</li>
+            <li>Минор $M_{ij}$ — определитель матрицы, полученной удалением строки $i$ и столбца $j$. Алгебраическое дополнение $A_{ij}=(-1)^{i+j}M_{ij}$. Разложение по строке $i$: $\det A=\sum_j a_{ij}A_{ij}$; аналогично по столбцу.</li>
+            <li>Пример. \(\det\begin{pmatrix}2&amp;1\\3&amp;4\end{pmatrix}=8-3=5\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>1.3. Системы линейных алгебраических уравнений</h3>
+            <p>Краткая теория и дополнительный пример.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 3</h3>
+              <p>Определения и приёмы</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Систему записывают как $AX=B$, где $A$ — матрица коэффициентов, $X$ — столбец неизвестных, $B$ — столбец свободных членов. Расширенная матрица — $[A\mid B]$. Решение обращает все уравнения системы в верные равенства.</li>
+            <li>Система <strong>совместна</strong>, если имеет решение, и <strong>несовместна</strong>, если решений нет. Совместная система <strong>определённа</strong>, если решение единственно, и <strong>неопределённа</strong>, если решений несколько; в последнем случае общее решение содержит свободные параметры, а конкретные их значения дают частное решение.</li>
+            <li><strong>Метод Крамера.</strong> Для квадратной системы при $\Delta=\det A\ne0$ единственное решение задаётся формулами $x_j=\frac{\Delta_j}{\Delta},$</li>
+            <li>где $\Delta_j$ получается заменой $j$-го столбца матрицы $A$ столбцом $B$. При $\Delta=0$ эти формулы неприменимы.</li>
+            <li><strong>Метод Гаусса.</strong> Элементарными преобразованиями строк привести $[A\mid B]$ к ступенчатому виду: строки можно переставлять, умножать на ненулевое число и прибавлять к одной строке другую, умноженную на число. Затем выполнить обратный ход, выражая неизвестные снизу вверх. Нулевая строка не влияет на систему.</li>
+            <li>Критерий совместности: $\operatorname{rank}A=\operatorname{rank}[A\mid B]$. Если общий ранг равен числу неизвестных, решение единственно; если меньше — имеются свободные переменные и бесконечно много решений. Неравенство рангов означает несовместность. Ранг ступенчатой матрицы равен числу её ненулевых строк.</li>
+            <li>Пример. Для системы \(x+y=3,\ x-y=1\) сложение уравнений даёт \(2x=4\), значит \(x=2,\ y=1\). Подстановка проверяет оба равенства.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>1.4. Векторы</h3>
+            <p>Краткая теория и дополнительный пример.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 4</h3>
+              <p>Определения и приёмы</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Вектор задаётся направлением и длиной $|\mathbf a|$. Единичный вектор имеет длину 1; коллинеарные векторы лежат на параллельных или одной прямой; компланарные — в одной или параллельных плоскостях. В прямоугольном ортонормированном базисе $\mathbf a=a_x\mathbf i+a_y\mathbf j+a_z\mathbf k,\qquad |\mathbf a|=\sqrt{a_x^2+a_y^2+a_z^2}.$</li>
+            <li>Для точек $A(x_A,y_A,z_A)$ и $B(x_B,y_B,z_B)$ имеем $\overrightarrow{AB}=(x_B-x_A,y_B-y_A,z_B-z_A)$; расстояние $AB$ равно длине этого вектора. При сложении, вычитании и умножении на число соответствующие координаты складывают, вычитают и умножают на число. Направляющие косинусы ненулевого вектора равны $a_x/|\mathbf a|$, $a_y/|\mathbf a|$, $a_z/|\mathbf a|$.</li>
+            <li><strong>Скалярное произведение:</strong> $\mathbf a\cdot\mathbf b=|\mathbf a||\mathbf b|\cos\varphi=a_xb_x+a_yb_y+a_zb_z.$</li>
+            <li>Для ненулевых векторов $\cos\varphi=(\mathbf a\cdot\mathbf b)/(|\mathbf a||\mathbf b|)$; они перпендикулярны тогда и только тогда, когда их скалярное произведение равно нулю. Скалярная проекция $\mathbf a$ на направление ненулевого $\mathbf b$ равна $(\mathbf a\cdot\mathbf b)/|\mathbf b|$. Работа постоянной силы при перемещении: $W=\mathbf F\cdot\mathbf s$.</li>
+            <li><strong>Векторное произведение</strong> $\mathbf a\times\mathbf b$ перпендикулярно обоим векторам, его направление определяется правилом правой руки, а длина равна $|\mathbf a||\mathbf b|\sin\varphi$ — площади соответствующего параллелограмма. Его координаты: $\mathbf a\times\mathbf b=(a_yb_z-a_zb_y,\ a_zb_x-a_xb_z,\ a_xb_y-a_yb_x).$</li>
+            <li><strong>Смешанное произведение</strong> $(\mathbf a\times\mathbf b)\cdot\mathbf c$ равно определителю из координат этих векторов; его модуль — объём параллелепипеда. Оно равно нулю для компланарных векторов.</li>
+            <li>Если точка $M$ делит отрезок $AB$ в отношении $AM:MB=\lambda:1$, то $M=(A+\lambda B)/(1+\lambda)$, то есть эта формула применяется к каждой координате отдельно. При $\lambda=1$ получаем середину отрезка.</li>
+            <li>Пример. Для \(a=(1,2,2)\), \(b=(2,-1,0)\): \(|a|=3\), \(a\cdot b=0\); ненулевые векторы перпендикулярны.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>2.1. Функция</h3>
+            <p>Краткая теория и дополнительный пример.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 5</h3>
+              <p>Определения и приёмы</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Функция $y=f(x)$ сопоставляет каждому $x$ из области определения единственное значение $y$. График состоит из точек $(x,f(x))$. При нахождении области определения учитывают, например: знаменатель не равен нулю; подкоренное выражение для чётного корня неотрицательно; аргумент логарифма положителен.</li>
+            <li>На промежутке функция возрастает, если из $x_1&lt;x_2$ следует $f(x_1)&lt;f(x_2)$; убывает, если следует обратное неравенство. Монотонная функция на промежутке сохраняет один из этих характеров. Точка локального максимума (минимума) имеет значение не меньше (не больше) значений функции в достаточно близких точках области определения.</li>
+            <li>При симметричной относительно нуля области определения: чётная функция удовлетворяет $f(-x)=f(x)$, её график симметричен относительно оси $Oy$; нечётная — $f(-x)=-f(x)$, график симметричен относительно начала координат. Сложная функция получается подстановкой одной функции в другую: $y=f(g(x))$.</li>
+            <li>Основные элементарные функции: степенные, показательные $a^x$, логарифмические $\log_a x$ ($a&gt;0$, $a\ne1$), тригонометрические и обратные тригонометрические.</li>
+            <li>Пример. Для \(f(x)=\sqrt{2-x}/(x-1)\) область определения: \(x\le2\), \(x\ne1\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>2.2. Предел функции</h3>
+            <p>Краткая теория и дополнительный пример.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 6</h3>
+              <p>Определения и приёмы</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>$\lim_{x\to a}f(x)=L$ означает: значения $f(x)$ сколь угодно близки к $L$, если $x$ достаточно близок к $a$, но не равен ему. Бесконечно малая функция стремится к нулю; бесконечно большая по модулю неограниченно возрастает. Если $\alpha\to0$ и $\alpha\ne0$ в рассматриваемой проколотой окрестности, то $1/\alpha$ бесконечно велика; обратно, величина, обратная бесконечно большой, стремится к нулю.</li>
+            <li>Сумма конечного числа бесконечно малых и произведение бесконечно малой на ограниченную функцию — бесконечно малые. При существовании конечных пределов пределы суммы и произведения равны соответственно сумме и произведению пределов; для частного дополнительно нужен ненулевой предел знаменателя.</li>
+            <li>Сначала проверяют непосредственную подстановку там, где она допустима. Неопределённости $0/0$, $\infty/\infty$, $\infty-\infty$, $0\cdot\infty$, $1^\infty$, $0^0$, $\infty^0$ требуют преобразования; сами по себе они не определяют ответ. Для бесконечных пределов необходимо учитывать направление и знак.</li>
+            <li>Пример. \(\lim_{x\to2}(x^2+1)=5\) по непрерывности многочлена.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>2.3. Неопределённости $\infty/\infty$ и $\infty-\infty$</h3>
+            <p>Краткая теория и дополнительный пример.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 7</h3>
+              <p>Определения и приёмы</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Для отношения многочленов при $x\to\pm\infty$ делят числитель и знаменатель на старшую степень $x$. Если степень числителя меньше степени знаменателя, предел равен нулю; если равна — отношению старших коэффициентов. Если больше, модуль отношения стремится к бесконечности, а знак зависит от коэффициентов, разности степеней и направления предела.</li>
+            <li>В более общем случае выделяют наиболее быстро растущий множитель. Разность $\infty-\infty$ преобразуют в дробь, например приведением к общему знаменателю или умножением на сопряжённое выражение. Для корней полезно $\sqrt A-\sqrt B=(A-B)/(\sqrt A+\sqrt B)$, когда правая часть определена.</li>
+            <li>Пример. \(\lim_{x\to\infty}(\sqrt{x^2+x}-x)=\lim x/(\sqrt{x^2+x}+x)=1/2\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>2.4. Неопределённость $0/0$</h3>
+            <p>Краткая теория и дополнительный пример.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 8</h3>
+              <p>Определения и приёмы</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Разложить числитель и знаменатель на множители, выделить общий множитель, стремящийся к нулю, и сократить его в проколотой окрестности. Используют разложение многочленов, формулы сокращённого умножения и сопряжённые выражения. Затем вычисляют предел полученного выражения.</li>
+            <li>Другой приём — эквивалентные бесконечно малые: $f\sim g$ означает $f/g\to1$. При $t\to0$ (углы в радианах): $\sin t\sim t,\quad \tan t\sim t,\quad 1-\cos t\sim\frac{t^2}{2},\quad \ln(1+t)\sim t,\quad e^t-1\sim t,\quad (1+t)^\alpha-1\sim\alpha t\quad(\alpha\ne0).$</li>
+            <li>Эквивалентные величины удобно заменять в произведениях и частных; в слагаемых разности такая замена без дополнительного обоснования может дать неверный результат.</li>
+            <li>Пример. \(\lim_{x\to2}(x^2-4)/(x-2)=\lim_{x\to2}(x+2)=4\); сокращение допустимо при \(x\ne2\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>2.5. Неопределённость $1^\infty$</h3>
+            <p>Краткая теория и дополнительный пример.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 9</h3>
+              <p>Определения и приёмы</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Второй замечательный предел: при $t\to0$ $ (1+t)^{1/t}\to e.$</li>
+            <li>Если $u(x)\to0$, $v(x)\to\infty$ и $u(x)v(x)\to L$ (конечное число), то при положительном основании $[1+u(x)]^{v(x)}\to e^L.$</li>
+            <li>Общий способ для положительного основания $f(x)$: положить $y=f(x)^{g(x)}$, найти предел $g(x)\ln f(x)$ и затем перейти к экспоненте. Это особенно удобно, когда выражение не сразу приводится к виду второго замечательного предела.</li>
+            <li>Пример. \(\lim_{x\to\infty}(1+2/x)^{3x}=e^6\), поскольку \(3x\ln(1+2/x)\to6\).</li>
+          </ol>
+        </article>
       </div>
     </section>
-    <!-- empty-section:end -->
+
+    <section id="math-algebra" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Задача 02</p>
+            <h2>Линейная и векторная алгебра</h2>
+          </div>
+          <p class="section-desc">Черновые решения № 1–20 по пособию, с. 22–24. Не все условия и подробные преобразования воспроизведены; перед переписыванием сверьте с оригиналом. В № 2.4 размеры не согласованы, в № 10 возможны два ответа.</p>
+        </div>
+        <div class="subhead">
+          <div>
+            <h3>1. Действия над матрицами</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 1</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Прибавляем 5 к диагональным элементам: \(A+5E=\begin{pmatrix}7&amp;3\\3&amp;3\end{pmatrix}\). 2. Почленно вычисляем \(5A-3B+2C\): \(\begin{pmatrix}-20&amp;-7&amp;8\\28&amp;19&amp;-6\\-5&amp;18&amp;27\end{pmatrix}.\)</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>2. Произведения матриц</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 2</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Каждый элемент произведения — скалярное произведение соответствующих строки и столбца.</li>
+            <li>\(\begin{pmatrix}2&amp;3\\4&amp;5\end{pmatrix}\). 2. \(\begin{pmatrix}2&amp;-9&amp;14\\5&amp;-22&amp;-11\\-18&amp;19&amp;-32\end{pmatrix}\). 3. \(\begin{pmatrix}-14&amp;11\\10&amp;8\end{pmatrix}\). 4. Произведение <strong>не определено</strong>: первый множитель имеет размер \(3\times1\), второй — \(2\times3\); внутренние размеры не совпадают. 5. \(\begin{pmatrix}7\\3\end{pmatrix}\). 6. \(5+6-12+0=-1\). 7. \(\begin{pmatrix}5&amp;-10&amp;15&amp;0\\-3&amp;6&amp;-9&amp;0\\-4&amp;8&amp;-12&amp;0\\1&amp;-2&amp;3&amp;0\end{pmatrix}\). 8. Сначала произведение двух последних множителей равно \((-6,7,1)^T\); итог: \(\begin{pmatrix}33\\-18\\-31\\32\end{pmatrix}\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>3. Определители второго порядка</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 3</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>По формуле \(ad-bc\):</li>
+            <li>\(1\cdot(-4)-2\cdot(-3)=2\). 2. \(\cos^2\alpha+\sin^2\alpha=1\). 3. \(\tan^2\beta+1=1/\cos^2\beta\), где \(\cos\beta\ne0\). 4. \(x^3-(x-1)(x^2+x+1)=1\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>4. Определители третьего порядка</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 4</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Разложение по первой строке дает:</li>
+            <li>\(3(−6−6)−2(6−12)−1(−4−8)=-12\). 2. \(2(9−8)−(15−2)+3(20−3)=40\). 3. \((12−9)−(6−3)+(3−2)=1\). 4. \(0\): первая и третья строки одинаковы.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>5. Уравнения и неравенства</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 5</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Определитель равен \(-2x^2+x-5\). Получаем \(2x^2-x+11=0\), дискриминант \(-87&lt;0\). <strong>Действительных решений нет.</strong> 2. Определитель равен \(\sin2x\cos3x+\sin3x\cos2x=\sin5x\). Ответ: \(x=\pi k/5\), \(k\in\mathbb Z\). 3. Левая часть равна \(18-x\), правая — \(7\). Ответ: \(x=11\). 4. Определитель равен \(5x+40\); из \(5x+40\le4\) получаем \(x\le-36/5\). 5. Определитель равен \(x^2-23\); из \(x^2-23&lt;0\) получаем \(-\sqrt{23}&lt;x&lt;\sqrt{23}\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>6. Системы: методы Гаусса и Крамера</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 6</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Для матрицы коэффициентов \(\Delta=-7\), а определители замены столбцов равны \(\Delta_1=21\), \(\Delta_2=-22\), \(\Delta_3=25\). По Крамеру \((x_1,x_2,x_3)=(-3,22/7,-25/7)\). Метод Гаусса приводит расширенную матрицу к \([I\mid(-3,22/7,-25/7)^T]\). 2. \(\Delta=0\), поэтому формулы Крамера неприменимы. При вычитании удвоенного первого уравнения из второго получаем \(y+2z=-4\), а при вычитании утроенного первого из третьего — \(2y+4z=0\). Противоречие: <strong>решений нет</strong>. 3. \(\Delta=-76\), определители замены столбцов: \(\Delta_x=-146\), \(\Delta_y=-142\), \(\Delta_z=-178\). По Крамеру \((x,y,z)=(73/38,71/38,89/38)\). Гаусс дает расширенную матрицу \([I\mid(73/38,71/38,89/38)^T]\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>7. Соответствия в параллелепипеде</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 7</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Принимая \(A\) за начало, имеем \(B=a\), \(D=b\), \(M=c\), \(K=b+c\), \(C=a+b\), \(N=a+c\), \(P=a+b+c\). Отсюда:</li>
+            <li>1 — д) \(\overrightarrow{AP}\); 2 — а) \(\overrightarrow{KB}\); 3 — в) \(\overrightarrow{MC}\); 4 — б) \(\overrightarrow{CM}\); 5 — г) \(\overrightarrow{ND}\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>8. Направляющие косинусы</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 8</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>\(\overrightarrow{AB}=(3,3,0)\), длина \(3\sqrt2\). Ответ: \((\cos\alpha,\cos\beta,\cos\gamma)=(1/\sqrt2,1/\sqrt2,0)\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>9. Углы с осями</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 9</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Необходимое и достаточное условие: сумма квадратов косинусов равна 1.</li>
+            <li>а) \(1/2+1/4+1/4=1\) — <strong>может</strong>. б) \(1/2+1/2+1/4=5/4\ne1\) — <strong>не может</strong>.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>10. Угол с осью Oy</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 10</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>\(\cos^2\beta=1-\cos^2120^\circ-\cos^245^\circ=1/4\). Знак не определен, поэтому <strong>\(\beta=60^\circ\) или \(120^\circ\)</strong>.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>11. Координаты векторов</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 11</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Для \(a=(3,-2,6)\), \(b=(-2,1,0)\):</li>
+            <li>а) \(a+b=(1,-1,6)\); б) \(a-b=(5,-3,6)\); в) \(2a=(6,-4,12)\); г) \(-0{,}5b=(1,-1/2,0)\); д) \(2a+3b=(0,-1,12)\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>12. Скалярные произведения</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 12</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>\(a\cdot b=3\cdot4\cos(\pi/3)=6\), \(a^2=9\), \(b^2=16\). Поэтому:</li>
+            <li>а) \(6\); б) \(9\); в) \((a+b)^2=9+12+16=37\); г) \((3a-2b)\cdot(a+2b)=3a^2+4a\cdot b-4b^2=27+24-64=-13\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>13. Работа силы</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 13</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>\(\overrightarrow{AB}=(1,1,-6)\). Работа \(W=f\cdot\overrightarrow{AB}=3-2+30=31\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>14. Перпендикулярность диагоналей</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 14</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>\(\overrightarrow{AC}=(-5,3,-1)\), \(\overrightarrow{BD}=(-6,-9,3)\). Их скалярное произведение \(30-27-3=0\); следовательно, диагонали перпендикулярны.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>15. Угол при вершине B</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 15</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>\(\overrightarrow{BA}=(3,0,4)\), \(\overrightarrow{BC}=(7,-4,1)\). Их произведение равно \(25\), длины — \(5\) и \(\sqrt{66}\). Ответ: \(\angle ABC=\arccos(5/\sqrt{66})\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>16. Упростить выражение</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 16</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>В ортонормированном базисе \((2i-j)\cdot j=-1\), \((j-2k)\cdot k=-2\), \((i-2k)^2=5\). Сумма равна <strong>2</strong>.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>17. Середина вектора</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 17</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>\(C=A+\frac12\overrightarrow{AB}=(1,5/4,-2)+(3/4,-1/4,1)=(7/4,1,-1)\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>18. Четверть отрезка от A</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 18</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>\(P=A+\tfrac14(B-A)=(1/3,-1,2)+\tfrac14(8/3,4,-6)=(1,0,1/2)\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>19. Четвертая вершина параллелограмма</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 19</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>Для последовательных вершин используем равенство сумм концов диагоналей: \(A+C=B+D\). Поэтому \(D=A+C-B=(2,0,6)\).</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>20. Конец отрезка по середине</h3>
+            <p>Ответы и краткие вычисления; для полной записи условий обращайтесь к пособию.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 20</h3>
+              <p>Решение</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li>\(B=2C-A=(1,1/2,2)-(2,1/2,3)=(-1,0,-1)\).</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section id="math-limits" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Задача 03</p>
+            <h2>Практика: пределы</h2>
+          </div>
+          <p class="section-desc">Решения № 1–49 по пособию, с. 38–39. В № 3 в условии разные переменные; показаны буквальное и предполагаемое прочтения. Преобразования в части задач сокращены.</p>
+        </div>
+        <div class="subhead">
+          <div>
+            <h3>Пределы на бесконечности</h3>
+            <p>Старшие степени и сопряжённые выражения.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 1</h3>
+              <p>Пределы № 1–19</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li><strong>№ 1.</strong> $\displaystyle\lim_{n\to\infty}\frac{2n+1}{n+1}=\frac21=2$.</li>
+            <li><strong>№ 2.</strong> $\displaystyle\lim_{n\to\infty}\frac{3n+1}{2n-1}=\frac32$.</li>
+            <li><strong>№ 3.</strong> $\displaystyle\lim_{n\to\infty}\frac{x^2-3x}{x^2-8}$. В оригинале под знаком предела указано $n\to\infty$, хотя выражение зависит от $x$: при буквальном чтении предел равен самому выражению при $x^2\ne8$. Если предполагается $x\to\infty$, ответ равен $1$.</li>
+            <li><strong>№ 4.</strong> $\displaystyle\lim_{x\to\infty}\frac{4x^2}{x^2-1}=4$.</li>
+            <li><strong>№ 5.</strong> $\displaystyle\lim_{x\to\infty}\frac{1+2x+x^3}{10x^3+x^2-80}=\frac1{10}$.</li>
+            <li><strong>№ 6.</strong> $\displaystyle\lim_{x\to\infty}\frac{10x^2-x-6}{3x-x^3}=0$.</li>
+            <li><strong>№ 7.</strong> $\displaystyle\lim_{x\to\infty}\frac{x^3+1}{5x^4+8x^2+2}=0$.</li>
+            <li><strong>№ 8.</strong> $\displaystyle\lim_{x\to\infty}\frac{x^3-2x+6}{-3x^3+x^2-21}=-\frac13$.</li>
+            <li><strong>№ 9.</strong> $\displaystyle\lim_{x\to\infty}\frac{20x^2-5x+4}{20x-1}=+\infty$, так как дробь эквивалентна $x$.</li>
+            <li><strong>№ 10.</strong> $\displaystyle\lim_{x\to\infty}\frac{3x^5+2x+1}{x^3-1}=+\infty$, так как дробь эквивалентна $3x^2$.</li>
+            <li><strong>№ 11.</strong> $\displaystyle\lim_{n\to\infty}\frac{(2-n)(3-n)(4-n)}{(3n+1)^3}=-\frac1{27}$.</li>
+            <li><strong>№ 12.</strong> $\displaystyle\lim_{n\to\infty}\frac{(1+n)(2+n)(3+n)}{3n^3-1}=\frac13$.</li>
+            <li><strong>№ 13.</strong> $\displaystyle\lim_{n\to\infty}\frac{n^2-n-1}{\sqrt{n^3+2+5n^2}}=+\infty$: дробь эквивалентна $\sqrt n$.</li>
+            <li><strong>№ 14.</strong> $\displaystyle\lim_{b\to\infty}\frac{b+\sqrt{1+b^2+b^4}}{\sqrt{9b^4+1}}=\frac13$; делим числитель и знаменатель на $b^2$.</li>
+            <li><strong>№ 15.</strong> $\displaystyle\lim_{n\to\infty}\frac{\sqrt{2n^2+1}}{2n-1}=\frac{\sqrt2}{2}$.</li>
+            <li><strong>№ 16.</strong> $\displaystyle\lim_{n\to\infty}\frac{3n+1}{\sqrt{3n^3+1}}=0$.</li>
+            <li><strong>№ 17.</strong> $\displaystyle\lim_{n\to\infty}\frac{\sqrt[3]n-9n^2}{3n-\sqrt[4]{81n^8+1}}=3$: после деления на $n^2$ получаем $(-9)/(-3)$.</li>
+            <li><strong>№ 18.</strong> $\displaystyle\lim_{n\to\infty}(\sqrt{n^2+n+1}-\sqrt{n^2-n})=\lim\frac{2n+1}{\sqrt{n^2+n+1}+\sqrt{n^2-n}}=1$.</li>
+            <li><strong>№ 19.</strong> $\displaystyle\lim_{n\to\infty}(n-\sqrt{n^2-n+1})=\lim\frac{n-1}{n+\sqrt{n^2-n+1}}=\frac12$.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>Неопределённость 0/0</h3>
+            <p>Разложение на множители и сокращение.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 2</h3>
+              <p>Пределы № 20–24</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li><strong>№ 20.</strong> $\displaystyle\lim_{x\to-1}\frac{x^3+1}{x^2-4x-5}=\lim\frac{x^2-x+1}{x-5}=-\frac12$.</li>
+            <li><strong>№ 21.</strong> $\displaystyle\lim_{x\to1}\frac{2x^4-x^2-1}{x^3+2x^2-x-2}=\lim\frac{(x+1)(2x^2+1)}{(x+1)(x+2)}=1$.</li>
+            <li><strong>№ 22.</strong> $\displaystyle\lim_{x\to5}\frac{x^2-6x+5}{x^2-25}=\lim\frac{x-1}{x+5}=\frac25$.</li>
+            <li><strong>№ 23.</strong> $\displaystyle\lim_{x\to2}\frac{3x^2-6x}{x^2-4}=\lim\frac{3x}{x+2}=\frac32$.</li>
+            <li><strong>№ 24.</strong> $\displaystyle\lim_{x\to2}\frac{x^2-9x+14}{x^3-8}=\lim\frac{x-7}{x^2+2x+4}=-\frac5{12}$.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>Эквивалентные бесконечно малые</h3>
+            <p>Углы в радианах; эквивалентности используются при вычислении предела.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 3</h3>
+              <p>Пределы № 25–36</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li><strong>№ 25.</strong> $\displaystyle\lim_{x\to0}\frac{2\arcsin x}{3\operatorname{tg}2x}\sim\frac{2x}{6x}=\frac13$.</li>
+            <li><strong>№ 26.</strong> $\displaystyle\lim_{x\to0}\frac{3\sin x}{\operatorname{arctg}2x}=\frac32$.</li>
+            <li><strong>№ 27.</strong> $\displaystyle\lim_{x\to0}\frac{\ln(1+5x)}{\sin(0{,}5x)}=\frac5{0{,}5}=10$.</li>
+            <li><strong>№ 28.</strong> $\displaystyle\lim_{x\to1}\frac{e^{x-1}-1}{\operatorname{arctg}(x^2-1)}=\lim\frac{x-1}{(x-1)(x+1)}=\frac12$.</li>
+            <li><strong>№ 29.</strong> $\displaystyle\lim_{x\to0}\frac{1-\cos2x}{x\sin x}\sim\frac{2x^2}{x^2}=2$.</li>
+            <li><strong>№ 30.</strong> $\displaystyle\lim_{x\to0}\frac{\operatorname{tg}(x/5)}{\ln(1+2x)}=\frac1{10}$.</li>
+            <li><strong>№ 31.</strong> $\displaystyle\lim_{x\to2}\frac{\arcsin(x^2-4)}{e^{x-2}-1}=\lim\frac{(x-2)(x+2)}{x-2}=4$.</li>
+            <li><strong>№ 32.</strong> $\displaystyle\lim_{x\to0}\frac{x\operatorname{tg}x}{1-\cos3x}\sim\frac{x^2}{9x^2/2}=\frac29$.</li>
+            <li><strong>№ 33.</strong> $\displaystyle\lim_{x\to0}\frac{\ln(1+\sin x)}{e^{\operatorname{tg}4x}-1}=\frac{x}{4x}=\frac14$.</li>
+            <li><strong>№ 34.</strong> $\displaystyle\lim_{x\to0}\frac{e^{\sin5x}-1}{\ln(1+\operatorname{tg}x)}=\frac{5x}{x}=5$.</li>
+            <li><strong>№ 35.</strong> $\displaystyle\lim_{x\to0}\frac{\ln(1+x)}x=1$.</li>
+            <li><strong>№ 36.</strong> $\displaystyle\lim_{x\to1}\frac{x^2-1}{\ln x}=\lim\frac{(x-1)(x+1)}{x-1}=2$.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>Логарифмы и степени</h3>
+            <p>Непрерывность и знак показателя.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 4</h3>
+              <p>Пределы № 37–39</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li><strong>№ 37.</strong> $\displaystyle\lim_{x\to\infty}(\ln(2x+1)-\ln(x+2))=\ln\lim\frac{2x+1}{x+2}=\ln2$.</li>
+            <li><strong>№ 38.</strong> $\displaystyle\lim_{x\to\infty}\left(\frac12+\frac1x\right)^{1/x}=1$: основание стремится к $1/2$, показатель к нулю.</li>
+            <li><strong>№ 39.</strong> $\displaystyle\lim_{x\to-\infty}\left(2+\frac1x\right)^x=0$: основание стремится к $2&gt;1$, показатель к $-\infty$.</li>
+          </ol>
+        </article>
+        <div class="subhead">
+          <div>
+            <h3>Степенные пределы</h3>
+            <p>Для положительного основания используем логарифмирование.</p>
+          </div>
+        </div>
+        <article class="exercise">
+          <div class="exercise-head">
+            <div>
+              <h3>Упражнение 5</h3>
+              <p>Пределы № 40–49</p>
+            </div>
+          </div>
+          <ol class="answer-list">
+            <li><strong>№ 40.</strong> $\displaystyle\lim_{x\to\infty}\left(\cos\frac2x\right)^{x^2}=e^{-2}$, поскольку $x^2\ln(\cos(2/x))\to-2$.</li>
+            <li><strong>№ 41.</strong> $\displaystyle\lim_{x\to\infty}\left(1+\frac1x\right)^{1/x}=1$, так как логарифм стремится к нулю.</li>
+            <li><strong>№ 42.</strong> $\displaystyle\lim_{x\to\infty}\left(1+\frac{3x}{x^2+1}\right)^{x-4}=e^3$, поскольку $(x-4)3x/(x^2+1)\to3$.</li>
+            <li><strong>№ 43.</strong> $\displaystyle\lim_{x\to1}(2-x^2)^{1/(x-1)}=e^{-2}$, поскольку $(1-x^2)/(x-1)\to-2$.</li>
+            <li><strong>№ 44.</strong> $\displaystyle\lim_{x\to2}(5-x^2)^{1/(x-2)}=e^{-4}$, поскольку $(4-x^2)/(x-2)\to-4$.</li>
+            <li><strong>№ 45.</strong> $\displaystyle\lim_{x\to\infty}\left(1-\frac{7x+4}{2x^2+3x-1}\right)^{3x+5}=e^{-21/2}$.</li>
+            <li><strong>№ 46.</strong> $\displaystyle\lim_{x\to2}(3-x)^{1/(x-2)}=e^{-1}$.</li>
+            <li><strong>№ 47.</strong> $\displaystyle\lim_{x\to3}(4-x)^{1/(3-x)}=e$, поскольку $(3-x)/(3-x)=1$.</li>
+            <li><strong>№ 48.</strong> $\displaystyle\lim_{x\to\infty}\left(1+\frac{5x}{x^2-2}\right)^{x+7}=e^5$.</li>
+            <li><strong>№ 49.</strong> $\displaystyle\lim_{x\to\infty}\left(1-\frac{5x-3}{3x^2+2x-7}\right)^{2x-41}=e^{-10/3}$.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -58,7 +773,7 @@
         <span class="brand-mark small">М</span>
         <p>Математика — домашняя работа</p>
       </div>
-      <p class="footer-note">Математика · Скоро</p>
+      <p class="footer-note">Конспект: матрицы, векторы и пределы · Линейная и векторная алгебра · Практика: пределы</p>
     </div>
   </footer>
 
