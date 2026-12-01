@@ -37,7 +37,7 @@ TEMPLATE = """<!DOCTYPE html>
   <title>{browser_title}</title>
   <meta name="description" content="{description}">
   <link rel="icon" href="{favicon}">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261201-2">
 {katex}</head>
 <body data-subject="{subject_id}">
   <header class="site-header">
