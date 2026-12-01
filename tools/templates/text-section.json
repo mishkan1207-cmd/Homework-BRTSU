@@ -1,0 +1,42 @@
+{
+  "id": "new-text",
+  "title": "Новый текст",
+  "nav": "Текст",
+  "type": "text",
+  "description": "Короткое описание раздела для шапки сайта.",
+  "task_note": "**Задание.** Переведите текст. Незнакомые слова выпишите в словарь.",
+  "before": "irregular",
+  "card": {
+    "description": "Перевод текста, словарь и краткий пересказ.",
+    "meta": "Перевод + словарь"
+  },
+  "pairs": [
+    {
+      "en": "First paragraph in English.",
+      "ru": "Первый абзац по-русски."
+    },
+    {
+      "heading": {
+        "en": "Section heading",
+        "ru": "Заголовок раздела"
+      }
+    },
+    {
+      "en": "Second paragraph with **bold words**.",
+      "ru": "Второй абзац с **выделенными словами**."
+    }
+  ],
+  "vocab": [
+    ["word", "слово"],
+    ["example", "пример"]
+  ],
+  "retelling": {
+    "badge": "Бонус для зачёта",
+    "title": "Краткий пересказ текста (2 предложения)",
+    "intro": "Такой пересказ подойдёт для устного ответа.",
+    "sentences": [
+      "The first sentence of the retelling.",
+      "The second sentence of the retelling."
+    ]
+  }
+}

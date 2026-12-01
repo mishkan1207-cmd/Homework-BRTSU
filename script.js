@@ -89,4 +89,20 @@
 
     sections.forEach((section) => observer.observe(section));
   }
+
+  /* Math formulas: render with KaTeX when the library is available */
+  document.addEventListener('DOMContentLoaded', () => {
+    if (typeof window.renderMathInElement !== 'function') return;
+
+    window.renderMathInElement(document.body, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false },
+        { left: '\\(', right: '\\)', display: false },
+        { left: '\\[', right: '\\]', display: true },
+      ],
+      throwOnError: false,
+      ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+    });
+  });
 })();

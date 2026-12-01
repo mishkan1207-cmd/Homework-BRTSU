@@ -1,0 +1,131 @@
+{
+  "id": "the-uk",
+  "title": "The United Kingdom",
+  "nav": "UK",
+  "type": "text",
+  "description": "Перевод текста о Великобритании: география, климат, города и экономика, словарь и краткий пересказ.",
+  "task_note": "**Задание.** Переведите текст. Незнакомые слова выпишите в словарь.",
+  "card": {
+    "description": "Перевод текста о Великобритании, словарь и краткий пересказ для зачёта.",
+    "meta": "Перевод + словарь"
+  },
+  "pairs": [
+    {
+      "en": "The United Kingdom is an advanced European island country. It is surrounded by three bodies of water: the North Sea, in the eastern part, the English Channel in the southern part, and the Atlantic Ocean in the west. The country consists of England, Scotland, Wales, and Northern Ireland. The term “United Kingdom” is often confused with the term “Great Britain”, which is the name of the island, but not the state. Many smaller islands and adjacent territories form an integral part of this country, as well as the area of Northern Ireland in the northwest. The total area of the country is 242,500 sq. km. The population is over 67 million people, according to the 2020 statistical data.",
+      "ru": "Соединённое Королевство — развитая европейская островная страна. Она окружена тремя водными пространствами: Северным морем на востоке, Ла-Маншем на юге и Атлантическим океаном на западе. Страна состоит из Англии, Шотландии, Уэльса и Северной Ирландии. Термин «Соединённое Королевство» часто путают с термином «Великобритания», который является названием острова, а не государства. Множество более мелких островов и прилегающих территорий являются неотъемлемой частью этой страны, как и территория Северной Ирландии на северо-западе. Общая площадь страны — 242 500 кв. км. Население, по данным статистики за 2020 год, превышает 67 миллионов человек."
+    },
+    {
+      "en": "The British landscape is diverse. It includes flat countryside, low hills, and a long line of high mountains. In this unique island country, the climate is rather mild and a bit humid. Thanks to the warm waters of Gulf Stream the island is very green and the British climate is mild. Local summers are rather hot and winters are not cold. As the weather is very changeable in Britain, it is the favorite topic for discussion with the British. This geographical region is known for its warm weather in winter, and cool weather in summer, combined with intense rainfall and baffling winds over the year.",
+      "ru": "Ландшафт Великобритании разнообразен. Он включает равнинную сельскую местность, невысокие холмы и длинную цепь высоких гор. В этой уникальной островной стране климат довольно мягкий и немного влажный. Благодаря тёплым водам Гольфстрима остров очень зелёный, а климат Великобритании мягкий. Лето здесь довольно жаркое, а зимы не холодные. Поскольку погода в Британии очень изменчива, она является любимой темой для разговора с британцами. Этот географический район известен тёплой погодой зимой и прохладной летом в сочетании с обильными осадками и сильными ветрами в течение года."
+    },
+    {
+      "en": "There are numerous rivers and lakes in the UK. The water resources of great importance are the largest river the Thames, the longest one called the Severn, and many smaller rivers like the Mersey, the Clyde, and the Tyne. These natural resources play a critical role in the water supply of the nation. Unfortunately, the UK has already been affected by the ongoing climate change. The nation experiences increased rainfall, storms, and heatwaves.",
+      "ru": "В Великобритании много рек и озёр. Важнейшие водные ресурсы — крупнейшая река Темза, самая длинная река Северн, а также множество более мелких рек, таких как Мерси, Клайд и Тайн. Эти природные ресурсы играют решающую роль в водоснабжении страны. К сожалению, Великобритания уже испытывает на себе последствия происходящих изменений климата. В стране участились осадки, штормы и волны жары."
+    },
+    {
+      "en": "There are many beautiful lakes and mountains in Scotland and England. The highest point in the Highlands is Ben Nevis (1 340 metres).",
+      "ru": "В Шотландии и Англии много красивых озёр и гор. Высшая точка Шотландского нагорья — Бен-Невис (1340 метров)."
+    },
+    {
+      "en": "London, the official capital city and influential administrative center, is one of the most densely populated megalopolises in the world. Its population is over 9.2 million people. The major cities are Manchester, famous for its industrial heritage, Birmingham, Leeds, and Glasgow.",
+      "ru": "Лондон — официальная столица и влиятельный административный центр — является одним из самых густонаселённых мегаполисов мира. Его население превышает 9,2 миллиона человек. Крупные города: Манчестер, славящийся своим промышленным наследием, Бирмингем, Лидс и Глазго."
+    },
+    {
+      "en": "They are recognized as significant cultural, commercial, and industrial centers that contribute to the nation’s economic growth and sustainable social development. Many highly acclaimed universities and colleges can be found in the UK.",
+      "ru": "Они признаны значимыми культурными, торговыми и промышленными центрами, которые вносят вклад в экономический рост и устойчивое социальное развитие страны. В Великобритании можно найти множество высоко ценимых университетов и колледжей."
+    },
+    {
+      "en": "The UK has mixed economy that allows the nation to succeed both in international trade, the manufacturing industry, agriculture, and the services sector. Tourism is the number one national industry that keeps the UK economy flourishing. There are many places of huge interest in this popular destination that attract visitors from all over the world. Among them are the majestic Buckingham Palace, the Tower of London, and the British Museum in London.",
+      "ru": "Великобритания имеет смешанную экономику, что позволяет стране добиваться успехов в международной торговле, обрабатывающей промышленности, сельском хозяйстве и сфере услуг. Туризм — отрасль номер один, которая поддерживает процветание экономики Великобритании. В этом популярном направлении много мест, представляющих большой интерес и привлекающих посетителей со всего мира. Среди них величественный Букингемский дворец, Лондонский Тауэр и Британский музей в Лондоне."
+    },
+    {
+      "en": "Thus, the UK is a country with a highly developed economy and well-established scientific and cultural centers.",
+      "ru": "Таким образом, Великобритания — страна с высокоразвитой экономикой и сложившимися научными и культурными центрами."
+    },
+    {
+      "en": "A lot of famous people were born and lived in Great Britain. Among them are Shakespeare, Newton, Churchill, Paul McCartney, Joanne Rowling, Sting, David Beckham and many others.",
+      "ru": "Многие знаменитые люди родились и жили в Великобритании. Среди них Шекспир, Ньютон, Черчилль, Пол Маккартни, Джоан Роулинг, Стинг, Дэвид Бекхэм и многие другие."
+    }
+  ],
+  "vocab": [
+    ["advanced", "развитый, передовой"],
+    ["island country", "островная страна"],
+    ["be surrounded by", "быть окружённым"],
+    ["body of water", "водный массив, акватория"],
+    ["the North Sea", "Северное море"],
+    ["the English Channel", "Ла-Манш"],
+    ["consist of", "состоять из"],
+    ["Northern Ireland", "Северная Ирландия"],
+    ["be confused with", "путать с"],
+    ["the name of the island", "название острова"],
+    ["adjacent territory", "прилегающая территория"],
+    ["an integral part", "неотъемлемая часть"],
+    ["statistical data", "статистические данные"],
+    ["landscape", "ландшафт, рельеф"],
+    ["flat countryside", "равнинная сельская местность"],
+    ["low hill", "невысокий холм"],
+    ["a long line of high mountains", "длинная цепь высоких гор"],
+    ["mild", "мягкий"],
+    ["humid", "влажный"],
+    ["the Gulf Stream", "Гольфстрим"],
+    ["changeable", "переменчивый"],
+    ["the favorite topic for discussion", "любимая тема для разговора"],
+    ["cool", "прохладный"],
+    ["intense rainfall", "обильные осадки"],
+    ["baffling winds", "сильные, сбивающие с толку ветры"],
+    ["numerous", "многочисленный"],
+    ["water resource", "водный ресурс"],
+    ["the Thames", "Темза"],
+    ["the Severn", "Северн"],
+    ["the Mersey", "Мерси"],
+    ["the Clyde", "Клайд"],
+    ["the Tyne", "Тайн"],
+    ["water supply", "водоснабжение"],
+    ["climate change", "изменение климата"],
+    ["storm", "шторм"],
+    ["heatwave", "волна жары"],
+    ["the Highlands", "Шотландское нагорье"],
+    ["Ben Nevis", "Бен-Невис"],
+    ["official capital", "официальная столица"],
+    ["administrative center", "административный центр"],
+    ["densely populated", "густонаселённый"],
+    ["megalopolis", "мегаполис"],
+    ["industrial heritage", "промышленное наследие"],
+    ["significant", "значимый"],
+    ["commercial center", "торговый центр"],
+    ["sustainable social development", "устойчивое социальное развитие"],
+    ["highly acclaimed", "высоко ценимый"],
+    ["mixed economy", "смешанная экономика"],
+    ["international trade", "международная торговля"],
+    ["the manufacturing industry", "обрабатывающая промышленность"],
+    ["agriculture", "сельское хозяйство"],
+    ["the services sector", "сфера услуг"],
+    ["tourism", "туризм"],
+    ["flourish", "процветать"],
+    ["destination", "туристическое направление"],
+    ["attract visitors", "привлекать посетителей"],
+    ["Buckingham Palace", "Букингемский дворец"],
+    ["the Tower of London", "Лондонский Тауэр"],
+    ["the British Museum", "Британский музей"],
+    ["well-established", "сложившийся, укрепившийся"]
+  ],
+  "retelling": {
+    "badge": "Бонус для зачёта",
+    "title": "Краткий пересказ текста (12 предложений)",
+    "intro": "Такой пересказ подойдёт для устного ответа: 12 предложений, основные факты из текста.",
+    "sentences": [
+      "The United Kingdom is an advanced European island country surrounded by the North Sea, the English Channel and the Atlantic Ocean.",
+      "It consists of England, Scotland, Wales and Northern Ireland.",
+      "The country covers 242,500 square kilometres, and its population is over 67 million people.",
+      "The British landscape is diverse: flat countryside, low hills and high mountains.",
+      "Thanks to the Gulf Stream the climate is mild: summers are rather hot and winters are not cold.",
+      "The weather in Britain is very changeable, so it is a favorite topic for discussion with the British.",
+      "The largest river is the Thames, the longest is the Severn, and the highest point is Ben Nevis.",
+      "London is one of the most densely populated megalopolises in the world with over 9.2 million people.",
+      "The major cities are Manchester, Birmingham, Leeds and Glasgow.",
+      "The UK has a mixed economy, and tourism is the number one national industry.",
+      "Among the most popular places are Buckingham Palace, the Tower of London and the British Museum.",
+      "Many famous people were born in Great Britain, such as Shakespeare, Newton, Churchill and David Beckham."
+    ]
+  }
+}
